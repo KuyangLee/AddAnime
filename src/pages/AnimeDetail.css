@@ -1,0 +1,132 @@
+.detail-container {
+  max-width: 1000px; /* mas malapad */
+  margin: 20px auto;
+  padding: 20px 30px;
+  background: #fafafa;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.back-btn {
+  background: transparent;
+  border: none;
+  color: #4f46e5;
+  font-size: 14px;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.anime-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #4f46e5;
+  margin-bottom: 10px;
+}
+
+.anime-cover {
+  width: 220px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+.label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.input, .textarea, .file-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 70px;
+}
+
+.episodes-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2 columns */
+  gap: 20px;
+}
+
+.episode-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.subtitle {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.video-preview {
+  width: 100%;
+  max-height: 220px;
+  border-radius: 6px;
+  margin-top: 8px;
+  object-fit: cover;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-size: 14px;
+}
+
+.save-btn {
+  background: #4f46e5;
+  color: white;
+}
+.save-btn:hover {
+  background: #4338ca;
+}
+
+.complete-btn {
+  background: #ef4444;
+  color: white;
+}
+.complete-btn:hover {
+  background: #dc2626;
+}
+
+.add-btn {
+  background: #22c55e;
+  color: white;
+}
+.add-btn:hover {
+  background: #16a34a;
+}
+
+.loading {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 1.2rem;
+}

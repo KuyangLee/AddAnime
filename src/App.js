@@ -1,24 +1,21 @@
-import logo from './logo.svg';
-import './App.css';
+// App.js
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import Navbar from "./components/Navbar";
+import AnimeForm from "./pages/AnimeForm";
+import AnimeList from "./pages/AnimeList";
+import AnimeDetail from "./pages/AnimeDetail"; // ✅ import detail page
+import "./index.css";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<AnimeList />} />
+        <Route path="/add" element={<AnimeForm />} />
+        <Route path="/anime/:id" element={<AnimeDetail />} /> {/* ✅ new route */}
+      </Routes>
+    </Router>
   );
 }
 
